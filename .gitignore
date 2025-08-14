@@ -1,0 +1,5 @@
+project.txt
+__pycache__/
+*.pyc
+
+myenv
